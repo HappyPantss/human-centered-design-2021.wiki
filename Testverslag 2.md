@@ -11,3 +11,20 @@
 * Roger doet al meer met spraakt, bijvoorbeeld zijn lichten aan/uit zetten en ook met Siri via zijn iPhone.
 * Als het maar half werkt, wordt Roger eerder wat gefrustreerd.
 
+## Hoe ging er goed tijdens de test
+
+## Wat ging er fout tijdens de test
+
+## Opvallende inzichten
+
+## Wat komt er de volgende keer bij
+
+# Testplan
+## Wie
+## Datum
+## Product
+## Doel
+## Hoe testen
+## Doel van testen
+## Vragen
+
