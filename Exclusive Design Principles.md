@@ -37,3 +37,4 @@ Niet alleen de identiteit van je testpersoon is belangrijk, maar ook die van je 
 Je hebt toesteming om ook grappige ideeën uit te proberen. Dat maakt het idee wat luchtiger. Probeer je gekke ideeën toch uit te voeren. Dit maakt het gelijk wat persoonlijker.
 
 ### In mijn project
+* Verander de kleur van de knop en de achtergrond kijkend naar het type weer.

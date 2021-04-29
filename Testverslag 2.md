@@ -1,6 +1,8 @@
 ## Wat ga ik laten testen?
 ![Testpagina voor spraak.](https://i.imgur.com/Kt0LPCT.png)
 
+Het testen van spraak. Roger moet in het engels een kleur noemen, en de achtergrond krijgt die kleur. Er zijn een aantal kleuren die werken, die staan in de tekst.
+
 ## Wat is er opgevallen tijdens de test?
 * Doordat alles wordt ingezoomd door supernova, is de layout al erg anders dan bedoeld. 
 * De eerste paar testen lijken niet te werken. Er komt ook geen diagnostisch bericht. 
@@ -12,13 +14,17 @@
 * Als het maar half werkt, wordt Roger eerder wat gefrustreerd.
 
 ## Hoe ging er goed tijdens de test
-
+Roger vond het praten tegen de computer fijn, dit gebruikt hij namelijk ook op zijn iPhone.
+* Het snappen van de tekst en het idee
 ## Wat ging er fout tijdens de test
-
-## Opvallende inzichten
-
+De hele test. Het was nog niet zeker waarom het niet werkte, want dat konden een aantal dingen zijn.
+* Roger moest Engels praten, maar dit is niet zijn moedertaal.
+* Roger had maar een bepaalde tijd om wat in te spreken.
+* Je kon alleen wat inspreken met refresh
 ## Wat komt er de volgende keer bij
-
+* Meer tijd om het in te spreken
+* Iets kunnen inspreken met behulp van een knop
+* Iets van feedback, zodat je ziet wanneer je kan praten (zoals een wave)
 # Testplan
 ## Wie
 Roger Ravelli
@@ -27,7 +33,7 @@ Roger Ravelli
 Donderdag 15 april 2021
 
 ## Wat
-Test prototype, hand gemaakt voor Roger. Concept is [hier]() te vinden.
+Test prototype, hand gemaakt voor Roger. Concept is [hier](https://github.com/HappyPantss/human-centered-design-2021/wiki/Concept-2) te vinden.
 
 ## Doel
 * Meer over Roger zijn 'beperking' komen te weten

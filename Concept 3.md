@@ -1,2 +1,2 @@
 ## Derde testproduct
-![Barchart voor de test.](https://i.imgur.com/Wjp2Ydg.png)
+![Derde prototype](https://i.imgur.com/2n8nCmf.png)

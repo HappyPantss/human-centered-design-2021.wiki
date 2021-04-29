@@ -3,13 +3,18 @@
 ## Wat is er opgevallen tijdens de test?
 * Grafieken kan Roger bijna tot helemaal niet meer goed lezen. Dit komt door het inzoom level, en de grafiek schaalt niet mee. Contrast helpt Roger bij het beter kunnen lezen, maar de grijze achtergrond is vermoeiend voor Roger om naar te kijken. Hij word met een wit scherm namelijk zo goed al verblind.
 ## Hoe ging er goed tijdens de test
-
+* Roger kon tussen de knoppen navigeren
+* Hij snapte op welke knop hij stond
+* De contrasten waren goed
 ## Wat ging er fout tijdens de test
-
+* De grafiek was veelste veel ingezoomed
+* De grijze achtergrond was iets te verblindend
 ## Opvallende inzichten
 Roger heeft Maculadegeneratie, maculadegeneratie is een ingrijpende oogaandoening waardoor de gezichtsscherpte afneemt. Dit is het midden van zijn zicht.
 ## Wat komt er de volgende keer bij
-
+* Darkmode
+* Geen grafiek
+* Spraak
 # Testplan
 ## Wie
 Roger Ravelli
@@ -18,7 +23,7 @@ Roger Ravelli
 Donderdag 8 april 2021
 
 ## Wat
-Test prototype, hand gemaakt voor Roger. Concept is [hier]() te vinden.
+Test prototype, hand gemaakt voor Roger. Concept is [hier](https://github.com/HappyPantss/human-centered-design-2021/wiki/Concept-1) te vinden.
 
 ## Doel
 * Meer over Roger zijn 'beperking' komen te weten
